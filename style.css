@@ -66,6 +66,14 @@ main {
 #apresentacao {
     text-align: center;
     margin-bottom: 40px;
+    animation-name: aparecer;
+    animation-duration: 1s;
+}
+
+/* a apresentacao sobe e vai aparecendo quando abre a pagina */
+@keyframes aparecer {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0px);}
 }
 
 /* cada empresa fica numa caixa */
@@ -75,6 +83,19 @@ main {
     padding: 15px 25px;
     border-left: 6px solid #fca311;
     border-radius: 6px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#trabalho article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+#saudacao {
+    color: #fca311;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 0px;
 }
 
 main ul {
@@ -121,6 +142,10 @@ footer {
     padding: 10px 25px;
     border-radius: 5px;
     margin-top: 10px;
+}
+
+.botao {
+    transition: background-color 0.3s;
 }
 
 .botao:hover {
