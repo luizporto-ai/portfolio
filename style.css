@@ -70,6 +70,15 @@ main {
     animation-duration: 1s;
 }
 
+/* foto de perfil redonda */
+.foto {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #fca311;
+    margin-top: 20px;
+}
+
 /* a apresentacao sobe e vai aparecendo quando abre a pagina */
 @keyframes aparecer {
     from {opacity: 0; transform: translateY(30px);}
